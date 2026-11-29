@@ -38,6 +38,14 @@ AI bir işi "bitti" diye teslim etmeden önce bu listedeki her maddenin işaretl
 - [ ] Kurulum listesi + kaldırma komutu `INSTALL.md`'ye yazıldı.
 - [ ] `CLAUDE.md`'de "Kurulu araçlar ve sürümleri" bölümü güncellendi.
 
+## 🎨 UI Kalite Kapısı (arayüz varsa)
+- [ ] `UI_TASARIM_KALITESI.md` okundu; arayüz yoksa **N/A** işaretlendi.
+- [ ] 5 satırlık yön (ürün/karakter/dünya/anlar/imza) rapora yazıldı, kullanıcıya sorulmadı.
+- [ ] Dokuz geçiş sırayla uygulandı.
+- [ ] Önce/sonra ekran görüntüsü karşılaştırıldı (en fazla 3 render turu).
+- [ ] Emoji ikon, glow, gradyan metin, gereksiz animasyon kalmadı.
+- [ ] CC BY 4.0 atıfı korundu (kaynak dosya kopyalandıysa).
+
 ## 🧪 Doğrulama Kanıtı
 - [ ] Program gerçekten çalıştırıldı ve çıktı logu paylaşıldı.
 - [ ] İstenen özellikler tek tek test edildi.

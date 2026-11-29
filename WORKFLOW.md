@@ -28,6 +28,13 @@ Bir talebin gelişiyle, teslimatı arasındaki zorunlu döngüdür. Adımlar atl
 - Kurulanlar `INSTALL.md` ve `CLAUDE.md`'ye yazılır; kaldırma komutu da belirtilir.
 - **ÇIKTI:** Sürüm çıktıları + kurulum listesi.
 
+### 2C. UI Kalite Kapısı (arayüz varsa)
+- Web/arayüz işlerinde `UI_TASARIM_KALITESI.md` uygulanır; backend/CLI işlerinde **N/A** işaretlenir.
+- AI 5 satırlık yönü kendisi belirler, rapora yazar, **kullanıcıya sormaz**.
+- Dokuz geçiş sırayla uygulanır; önce/sonra ekran görüntüsü kanıt olarak kaydedilir.
+- Playwright/ffmpeg gerektiren hikâye videosu varsayılan olarak yapılmaz; istenirse `KURULUM_REHBERI.md` izinleri uygulanır.
+- **ÇIKTI:** Yön satırları + önce/sonra görüntü + kontrol listesi.
+
 ### 3. Uygulama (Build Phase)
 - Plan onaylandığında AI işe başlar. **(Otonom modda plan AI tarafından kendi içinde onaylanır; kullanıcıya sorulmaz.)**
 - Değişiklikler küçük parçalar halinde yapılır.
