@@ -38,6 +38,14 @@ AI bir işi "bitti" diye teslim etmeden önce bu listedeki her maddenin işaretl
 - [ ] Kurulum listesi + kaldırma komutu `INSTALL.md`'ye yazıldı.
 - [ ] `CLAUDE.md`'de "Kurulu araçlar ve sürümleri" bölümü güncellendi.
 
+## 🗄️ Veritabanı ve Sunucu (varsa; yoksa N/A)
+- [ ] Erişim ayrımı kanıtlandı: iki kullanıcı/kiracı ile test yapıldı (A, B'nin verisini göremiyor).
+- [ ] Çakışma engeli kanıtlandı: aynı kaynağa aynı anda iki işlem denendi, ikincisi reddedildi.
+- [ ] Silinen kritik veri geri getirilebildi; değişiklik kaydı (kim/ne/zaman) tutuldu.
+- [ ] Aynı istek iki kez gönderildiğinde tek işlem oluştu (kanıt: kayıt sayısı).
+- [ ] Sunucu taraması: kodda şifre yok, yetkisiz erişim yok, hata mesajı bilgi sızdırmıyor.
+- [ ] İndeksler gerçek sorgulara göre seçildi (her sütuna indeks yasak).
+
 ## 🎨 UI Kalite Kapısı (arayüz varsa)
 - [ ] `UI_TASARIM_KALITESI.md` okundu; arayüz yoksa **N/A** işaretlendi.
 - [ ] 5 satırlık yön (ürün/karakter/dünya/anlar/imza) rapora yazıldı, kullanıcıya sorulmadı.
